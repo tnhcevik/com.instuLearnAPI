@@ -1,0 +1,17 @@
+ @Then("api kullanicisi addCoupon icin request body hazırlar")
+    public void apiKullanicisiAddCouponIcinRequestBodyHazırlar() {
+
+        requestBody = new HashMap<>();
+        requestBody.put("type", "virtual coupon");
+        requestBody.put("private", "0");
+        requestBody.put("slug", "course görmek güzeldir");
+        requestBody.put("start_date", " 2025-11-25 );
+        requestBody.put("duration"", 40 );
+        requestBody.put("timezone", "America/New_York");
+        requestBody.put("thumbnail", ""/store/1/product-management-.jpg");
+        requestBody.put("image_cover", "/store/1/product-management.jpg");
+        requestBody.put("support", 1);
+        requestBody.put("certificate", 0);
+        requestBody.put("downloadable", 1);
+        requestBody.put("partner_instructor", 0);
+    }
